@@ -1,0 +1,44 @@
+{
+    "name": "",
+    "description": "",
+    "frequency": 50,
+    "time_series_resolutions_milliseconds": [
+        3600000
+    ],
+    "component_counts": [
+        {
+            "type": "ACBus",
+            "count": 4
+        },
+        {
+            "type": "Arc",
+            "count": 5
+        },
+        {
+            "type": "EnergyReservoirStorage",
+            "count": 1
+        },
+        {
+            "type": "Line",
+            "count": 5
+        },
+        {
+            "type": "PowerLoad",
+            "count": 4
+        },
+        {
+            "type": "RenewableDispatch",
+            "count": 2
+        },
+        {
+            "type": "ThermalStandard",
+            "count": 7
+        }
+    ],
+    "time_series_counts": [
+        {
+            "type": "Deterministic",
+            "count": 6
+        }
+    ]
+}

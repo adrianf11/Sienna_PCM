@@ -1,0 +1,18 @@
+{
+  "model_file": "testCase3.xlsx",
+  "start_date": {
+    "year": 2020,
+    "month": 7,
+    "day": 2
+  },
+  "solver_name": "Gurobi",
+  "mipgap": 0.5,
+  "sim_type": "Deterministic",
+  "simulation_length": 5,
+  "simulation_interval": 24,
+  "rolling_horizon_hours": 48,
+  "sim_output_name": "3_day_UC",
+  "network_model" : "CopperPlate",
+  "use_slacks": true,
+  "system_base_mva": 100.0
+} 
