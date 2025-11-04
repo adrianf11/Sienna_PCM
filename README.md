@@ -18,7 +18,7 @@ The entire workflow is orchestrated through pipeline.jl, which calls a set of mo
 
 - plotting.jl - processes simulation outputs, plots generation and cost metrics, and summarises key results.
 
-All model configuration parameters (such as start date, forecast horizon, solver selection, and simulation type) are stored in config.json, enabling full reproducibility and flexible experimentation.
+All model configuration parameters (such as start date, forecast horizon, solver selection, and simulation type) are stored in config.json, enabling reproducibility and flexible experimentation.
 
 ---
 
